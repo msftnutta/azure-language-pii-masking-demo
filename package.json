@@ -1,0 +1,15 @@
+{
+  "name": "language-mask-pii",
+  "version": "1.0.0",
+  "description": "Simple single-page Node.js app that detects and auto-masks PII using Azure AI Language service.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@azure/ai-language-text": "^1.1.0",
+    "@azure/core-auth": "^1.7.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
