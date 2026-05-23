@@ -10,6 +10,6 @@
     "@azure/ai-language-text": "^1.1.0",
     "@azure/core-auth": "^1.7.0",
     "dotenv": "^16.4.5",
-    "express": "^4.19.2"
+    "express": "^4.22.2"
   }
 }
